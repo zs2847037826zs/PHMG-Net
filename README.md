@@ -78,7 +78,7 @@ python train.py
 
 Example custom training command:
 ```bash
-python train.py --batch_size 128 --lr 0.005  --modes weight sugar persistent
+python train.py --input_size 256 --batch_size 128 --lr 0.001 --epochs 150 --seed 42 --modes weight sugar persistent
 ```
 
 ## Output
